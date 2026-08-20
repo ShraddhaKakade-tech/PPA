@@ -1,0 +1,23 @@
+#include<iostream>
+using namespace std;
+#pragma pack(1)
+
+class Demo
+{
+    public:
+        int i;
+        float f;
+        char ch;
+};
+int main()
+{
+  Demo dobj;
+  dobj.i=11;
+  dobj.ch='A';
+  dobj.f=3.14;
+  cout<<dobj.i<<"\n";
+  cout<<dobj.f<<"\n";
+  cout<<dobj.ch<<"\n";
+
+    return 0;
+}
