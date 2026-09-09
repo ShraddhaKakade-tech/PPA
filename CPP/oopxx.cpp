@@ -1,0 +1,48 @@
+#include<iostream>
+using namespace std;
+
+class Arithmetic
+{
+    public:
+        int No1;
+        int No2;
+
+        Arithmetic()
+        {
+            this->No1 = 0;
+            this->No2 = 0;                         
+
+        }
+        Arithmetic(int i, int j)
+        {
+            this->No1 = i;
+            this->No2 = j;
+        }
+        //int Addition(Arithmetic *this)
+        int Addition()
+        {
+            int Ans = 0;
+            Ans = this->No1 + this->No2;
+            return Ans;
+        }
+        //int Substraction(Arithmetic *this)
+        int Substraction()
+        {
+            int Ans = 0;
+            Ans = this->No1 - this->No2;
+            return Ans;
+        }
+};
+
+int main(){
+
+    Arithmetic aobj1(21,10);
+    int Result = 0;   
+    //res=addition(&obj1) 
+    Result = aobj1.Addition();   // Caller object is aobj1
+    cout<<"Addition is : "<<Result<<"\n";
+     Result = aobj1.Substraction();   // Caller object is aobj1
+    cout<<"Substraction is : "<<Result<<"\n";
+
+    return 0;
+}
